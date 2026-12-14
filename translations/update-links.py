@@ -31,6 +31,7 @@ LANGUAGES = [
     ("Bahasa Indonesia", "id"),
     ("فارسی", "fa"),
     ("עברית", "he"),
+    ("Беларуская", "be"),
 ]
 
 ROOT = Path(__file__).resolve().parent.parent

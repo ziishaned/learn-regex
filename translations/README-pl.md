@@ -35,6 +35,7 @@
 * [Bahasa Indonesia](../translations/README-id.md)
 * [فارسی](../translations/README-fa.md)
 * [עברית](../translations/README-he.md)
+* [Беларуская](../translations/README-be.md)
 ## Co to jest wyrażenie regularne?
 
 [![](https://img.shields.io/badge/-Download%20PDF%20-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://gum.co/learn-regex)

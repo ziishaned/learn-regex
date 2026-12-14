@@ -25,6 +25,7 @@
 * [Bahasa Indonesia](../translations/README-id.md)
 * [فارسی](../translations/README-fa.md)
 * [עברית](../translations/README-he.md)
+* [Беларуская](../translations/README-be.md)
 
 
 ## Apa itu Ekspresi Reguler?
