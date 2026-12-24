@@ -36,6 +36,7 @@
 * [فارسی](../translations/README-fa.md)
 * [العربية](../translations/README-ar.md)
 * [עברית](../translations/README-he.md)
+* [Беларуская](../translations/README-be.md)
 
 ## Qu'est-ce qu'une expression régulière?
 

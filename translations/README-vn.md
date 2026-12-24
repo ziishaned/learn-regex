@@ -37,6 +37,7 @@
 * [فارسی](../translations/README-fa.md)
 * [العربية](../translations/README-ar.md)
 * [עברית](../translations/README-he.md)
+* [Беларуская](../translations/README-be.md)
 
 
 ## Biểu thức chính quy là gì?
