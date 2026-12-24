@@ -30,6 +30,7 @@ LANGUAGES = [
     ("Tiếng Việt", "vn"),
     ("Bahasa Indonesia", "id"),
     ("فارسی", "fa"),
+    ("العربية", "ar"),
     ("עברית", "he"),
 ]
 

@@ -34,6 +34,7 @@
 * [Tiếng Việt](../translations/README-vn.md)
 * [Bahasa Indonesia](../translations/README-id.md)
 * [فارسی](../translations/README-fa.md)
+* [العربية](../translations/README-ar.md)
 * [עברית](../translations/README-he.md)
 
 ## Düzenli İfade Nedir?
