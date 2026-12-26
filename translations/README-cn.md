@@ -316,6 +316,8 @@ print(match.group('year'), match.group('month'))  # 2031 07
 
 Ruby 和 Java 也支持 `(?<name>...)`。匹配成功后，Ruby 用 `match[:year]` 读取 `MatchData` 中的命名组，Java 用 `matcher.group("year")` 读取 `Matcher` 中的命名组。
 
+在 Ruby 中，只要正则表达式中有命名捕获组，普通的未命名组就只参与匹配，捕获编号只分配给命名组。例如，用 `m = /(a)(?<named>b)/.match('ab')` 匹配时，整个匹配仍是 `ab`。此时 `m[:named]` 和 `m[1]` 都返回 `"b"`，而 `m[2]` 返回 `nil`。
+
 ## 2.6 `|` 或运算符
 
 或运算符就表示或，用作判断条件。
